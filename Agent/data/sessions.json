@@ -1,0 +1,46 @@
+[
+  {
+    "event": "login",
+    "time": "2026-06-10 16:34:12"
+  },
+  {
+    "event": "login",
+    "time": "2026-06-10 16:36:31"
+  },
+  {
+    "event": "logout",
+    "time": "2026-06-10 16:40:04",
+    "duration_seconds": 212.7,
+    "duration_human": "0h 3m 32s"
+  },
+  {
+    "event": "logout",
+    "time": "2026-06-10 16:40:08",
+    "duration_seconds": 216.8,
+    "duration_human": "0h 3m 36s"
+  },
+  {
+    "event": "login",
+    "time": "2026-06-10 17:22:14"
+  },
+  {
+    "event": "logout",
+    "time": "2026-06-10 17:22:37",
+    "duration_seconds": 23.9,
+    "duration_human": "0h 0m 23s"
+  },
+  {
+    "event": "logout",
+    "time": "2026-06-10 17:22:42",
+    "duration_seconds": 28.0,
+    "duration_human": "0h 0m 27s"
+  },
+  {
+    "event": "login",
+    "time": "2026-06-10 18:02:02"
+  },
+  {
+    "event": "login",
+    "time": "2026-06-10 18:05:46"
+  }
+]

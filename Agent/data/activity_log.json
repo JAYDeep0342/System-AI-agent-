@@ -1,0 +1,553 @@
+[
+  {
+    "type": "activity_poll",
+    "poll_number": 151,
+    "window": {
+      "window_title": "GitHub - Your Repositories",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - Your Repositories",
+      "timestamp": "2026-06-10 18:18:54"
+    },
+    "idle": {
+      "idle_seconds": 0.0,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:18:54"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 133,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 135,
+      "distance_pixels": 107639.7,
+      "current_position": [
+        1142,
+        127
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:18:54"
+    },
+    "timestamp": "2026-06-10 18:18:54"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 152,
+    "window": {
+      "window_title": "GitHub - New repository",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - New repository",
+      "timestamp": "2026-06-10 18:18:59"
+    },
+    "idle": {
+      "idle_seconds": 0.0,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:18:59"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 108435.2,
+      "current_position": [
+        700,
+        285
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:18:59"
+    },
+    "timestamp": "2026-06-10 18:18:59"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 153,
+    "window": {
+      "window_title": "GitHub - New repository",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - New repository",
+      "timestamp": "2026-06-10 18:19:04"
+    },
+    "idle": {
+      "idle_seconds": 0.2,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:04"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 108435.2,
+      "current_position": [
+        700,
+        285
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:04"
+    },
+    "timestamp": "2026-06-10 18:19:04"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 154,
+    "window": {
+      "window_title": "GitHub - New repository",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - New repository",
+      "timestamp": "2026-06-10 18:19:09"
+    },
+    "idle": {
+      "idle_seconds": 0.2,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:09"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 108435.2,
+      "current_position": [
+        700,
+        285
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:09"
+    },
+    "timestamp": "2026-06-10 18:19:09"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 155,
+    "window": {
+      "window_title": "GitHub - New repository",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - New repository",
+      "timestamp": "2026-06-10 18:19:15"
+    },
+    "idle": {
+      "idle_seconds": 0.3,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:15"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 108435.2,
+      "current_position": [
+        700,
+        285
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:15"
+    },
+    "timestamp": "2026-06-10 18:19:15"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 156,
+    "window": {
+      "window_title": "GitHub - New repository",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - New repository",
+      "timestamp": "2026-06-10 18:19:20"
+    },
+    "idle": {
+      "idle_seconds": 0.6,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:20"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 108435.2,
+      "current_position": [
+        700,
+        285
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:20"
+    },
+    "timestamp": "2026-06-10 18:19:20"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 157,
+    "window": {
+      "window_title": "GitHub - JAYDeep0342/System-AI-agent-",
+      "process_name": "chrome.exe",
+      "is_browser": true,
+      "website_title": "GitHub - JAYDeep0342/System-AI-agent-",
+      "timestamp": "2026-06-10 18:19:25"
+    },
+    "idle": {
+      "idle_seconds": 0.1,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:25"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 135,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 137,
+      "distance_pixels": 109586.6,
+      "current_position": [
+        885,
+        530
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:25"
+    },
+    "timestamp": "2026-06-10 18:19:25"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 158,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:30"
+    },
+    "idle": {
+      "idle_seconds": 0.0,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:30"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 138,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 140,
+      "distance_pixels": 111548.3,
+      "current_position": [
+        803,
+        630
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:30"
+    },
+    "timestamp": "2026-06-10 18:19:30"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 159,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:35"
+    },
+    "idle": {
+      "idle_seconds": 0.5,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:35"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 112589.8,
+      "current_position": [
+        935,
+        555
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:35"
+    },
+    "timestamp": "2026-06-10 18:19:35"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 160,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:40"
+    },
+    "idle": {
+      "idle_seconds": 0.1,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:40"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:40"
+    },
+    "timestamp": "2026-06-10 18:19:40"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 161,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:45"
+    },
+    "idle": {
+      "idle_seconds": 2.3,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:45"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:45"
+    },
+    "timestamp": "2026-06-10 18:19:45"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 162,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:50"
+    },
+    "idle": {
+      "idle_seconds": 0.0,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:50"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:50"
+    },
+    "timestamp": "2026-06-10 18:19:50"
+  },
+  {
+    "type": "app_usage_summary",
+    "data": {
+      "app_usage": {
+        "Antigravity IDE.exe": 436.4,
+        "Postman.exe": 43.4,
+        "chrome.exe": 140.5,
+        "IPMsg.exe": 20.8,
+        "idea64.exe": 160.4,
+        "Code.exe": 41.3
+      },
+      "timestamp": "2026-06-10 18:19:50"
+    }
+  },
+  {
+    "type": "session_info",
+    "data": {
+      "login_time": "2026-06-10 18:05:46",
+      "session_duration_seconds": 844.3,
+      "session_duration_human": "0h 14m 4s",
+      "timestamp": "2026-06-10 18:19:51"
+    }
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 163,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:19:56"
+    },
+    "idle": {
+      "idle_seconds": 0.2,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:19:56"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:19:56"
+    },
+    "timestamp": "2026-06-10 18:19:56"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 164,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:20:01"
+    },
+    "idle": {
+      "idle_seconds": 0.2,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:20:01"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:20:01"
+    },
+    "timestamp": "2026-06-10 18:20:01"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 165,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:20:06"
+    },
+    "idle": {
+      "idle_seconds": 0.7,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:20:06"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:20:06"
+    },
+    "timestamp": "2026-06-10 18:20:06"
+  },
+  {
+    "type": "activity_poll",
+    "poll_number": 166,
+    "window": {
+      "window_title": "AI Agent Model - Antigravity IDE - database.py",
+      "process_name": "Antigravity IDE.exe",
+      "is_browser": false,
+      "website_title": "",
+      "timestamp": "2026-06-10 18:20:11"
+    },
+    "idle": {
+      "idle_seconds": 0.0,
+      "is_idle": false,
+      "threshold": 120,
+      "timestamp": "2026-06-10 18:20:11"
+    },
+    "mouse": {
+      "clicks": {
+        "left": 140,
+        "right": 2,
+        "middle": 0
+      },
+      "total_clicks": 142,
+      "distance_pixels": 114131.6,
+      "current_position": [
+        931,
+        545
+      ],
+      "scroll_events": 610,
+      "timestamp": "2026-06-10 18:20:11"
+    },
+    "timestamp": "2026-06-10 18:20:11"
+  }
+]
